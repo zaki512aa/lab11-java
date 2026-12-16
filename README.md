@@ -20,7 +20,6 @@ mvn javafx:run -Djavafx.mainClass=lab10.CalculatorApp
 mvn javafx:run -Djavafx.mainClass=lab10.ShapesApp
 ```
 
-
 ### Сборка проекта
 ```bash
 mvn clean compile
